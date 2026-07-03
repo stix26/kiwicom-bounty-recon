@@ -1,0 +1,13 @@
+https://api.skypicker.com
+https://api.tequila.kiwi.com
+https://app.kiwi.com
+https://assets.balkan-prod.skypicker.com
+https://auth.skypicker.com
+https://dev.parking.kiwi.com
+https://docs.kiwi.com
+https://jobs.kiwi.com
+https://link.kiwi.com
+https://status.kiwi.com
+https://tequila.kiwi.com
+https://www.kiwi.com
+https://www.skypicker.com
