@@ -1,0 +1,18 @@
+Kiwi.com HackerOne Program (handle: kiwicom)
+
+In-scope (bounty-eligible):
+- www.kiwi.com (URL)
+- *.kiwi.com (WILDCARD)
+- *.skypicker.com (WILDCARD)
+- auth.skypicker.com (URL)
+- tequila.kiwi.com (URL)
+- jobs.kiwi.com (URL)
+- http://www.kiwi.com/stories (URL)
+- https://github.com/kiwicom/* (SOURCE_CODE)
+
+In-scope (no bounty):
+- status.kiwi.com (URL)
+- link.kiwi.com (URL)
+- Various other subdomains
+
+Key finding: tequila.kiwi.com - CORS origin reflection with credentials allowed
