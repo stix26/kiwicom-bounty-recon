@@ -1,0 +1,20 @@
+CORS Testing — 2026-07-02 — Kiwi.com
+
+Method: curl/Python with Origin: https://evil.com and Origin: null
+
+Results:
+1. tequila.kiwi.com
+   - ALL endpoints reflect Origin with credentials
+   - ACAO: https://evil.com (or any origin, including null)
+   - ACAC: true
+   - Status: 200 on all paths (SPA catch-all)
+   - Impact: Any website can make credentialed requests and read responses
+
+2. status.kiwi.com
+   - ACAO: * (wildcard, no credentials)
+   - Public status page, no impact
+
+3. All other live subdomains
+   - No CORS headers or properly restricted
+
+Notable: api.tequila.kiwi.com returns 404 with Credentials: true
